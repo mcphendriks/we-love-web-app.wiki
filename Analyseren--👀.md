@@ -1,7 +1,7 @@
 
 # Projectnaam: We-love-web-app
 
-📅 Datum: 25/09 t/m 16/10
+📅 Datum: 25-09 t/m 16-10
 
 ## Doel van de Analyse
 Maak met een framwework naar keuze een webapp om aantekeningen te maken van presentaties en workshops. 
